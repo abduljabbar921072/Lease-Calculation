@@ -1,0 +1,6 @@
+{
+  "name": "LeaseLedger",
+  "description": "IFRS 16 lease accounting workbench to differentiate operating and finance leases, calculate right-of-use assets and lease liabilities automatically, and generate financial statement notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
